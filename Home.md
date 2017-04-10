@@ -5,6 +5,11 @@ Le but de cet projet est la creation d'une simulation d'un carrefour urbain - vo
 
 Pour la réalisation de ce projet on utilise [pygame](https://www.pygame.org/news), parce qu'il est plus facile de mettre en œuvre l'aspect graphique.
 
-# 
+# Ce que nous voulons atteindre
+* une application interactible qui permet de changer la couleur des feux de signalisation en temps réel
 
+# Comment nous allons l'implémenter
+* chaque voiture représente une thread
+* les voitures se déplacent "framerate" indépendants
+* quand une voiture atteint le feu elle va attendra la couleur verte
 
