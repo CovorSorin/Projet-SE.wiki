@@ -10,6 +10,7 @@ Pour la réalisation de ce projet on utilise [pygame](https://www.pygame.org/new
 
 # Comment nous allons l'implémenter
 * chaque voiture représente une thread
+* quand une voiture sort de l'intersection le thread est utilise pour une autre voiture
 * les voitures se déplacent "framerate" indépendants
 * quand une voiture atteint le feu elle va attendra la couleur verte
 
