@@ -5,6 +5,8 @@ Le but de cet projet est la creation d'une simulation d'un carrefour urbain - vo
 
 Pour la réalisation de ce projet on utilise [pygame](https://www.pygame.org/news), parce qu'il est plus facile de mettre en œuvre l'aspect graphique.
 
+[Presentation](https://www.dropbox.com/s/xx1uoxjtqwug16g/Simulation-dun-Carrefour-urbain.ppsx?dl=0)
+
 # Ce que nous voulons atteindre
 * une application interactible qui permet de changer la couleur des feux de signalisation en temps réel
 
